@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&v=true&width=700&lines=Hi%2C+I'm+Swarupa+BM;AI+%26+ML+Engineer;Full-Stack+Developer;Always+learning+new+things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&v=true&width=700&lines=Hi%2C+I'm+SWAROOP+B+M;AI+%26+ML+Engineer;Full-Stack+Developer;Always+learning+new+things" alt="Typing SVG" />
 </div>
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
